@@ -1,0 +1,8 @@
+random_state: 42
+test_size: 0.2
+psi_bins: 10
+promotion_threshold: 0.15
+model_candidates:
+  - {name: random_forest, n_estimators: 200, max_depth: 8}
+  - {name: random_forest, n_estimators: 400, max_depth: 12}
+  - {name: extra_trees, n_estimators: 300, max_depth: 12}

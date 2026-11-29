@@ -1,0 +1,18 @@
+{
+  "experiment_name": "MP174-EV-Energy",
+  "registered_model_name": "MP174-EV-Energy-Model",
+  "data_sha256": "75cac556ca37370fc078f89136a3cc50f034568fd46ded449e6ffd16ae809840",
+  "candidate_run_ids": [
+    "8f2d55b2d23540dcb734eac21d09bdb8",
+    "89c4713eb50a431bbdf075ab9abee9a2",
+    "7648b310fae8498787e5543cc6a2e5aa",
+    "ff95fd6e6718401f97798595d9478c21"
+  ],
+  "v1_run_id": "ff95fd6e6718401f97798595d9478c21",
+  "v1_mae_validation": 2.4134830402164362,
+  "v2_run_id": "99ca9900dba94f27b9ded7204b8569ea",
+  "v1_version": 1,
+  "v2_version": 4,
+  "champion_version": 4,
+  "decision": "promote"
+}

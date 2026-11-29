@@ -1,0 +1,21 @@
+{
+  "psi": {
+    "battery_start_pct": 0.03618906982023821,
+    "session_minutes": 0.1751407263333401,
+    "charger_kw": 0.07755488233663363,
+    "temp_c": 0.026294435822739992,
+    "vehicle_age_yr": 5.751931912996504,
+    "queue_before": 0.031063930118181475
+  },
+  "most_drifted_feature": "vehicle_age_yr",
+  "mae_by_group": {
+    "Highway": 7.671401018047884,
+    "Mall": 5.848580978552669,
+    "Residential": 5.506297970575256
+  },
+  "worst_served_group": "Highway",
+  "mae_v1_on_check": 6.486190592171433,
+  "mae_v2_on_check": 3.0123116182503042,
+  "decision": "promote",
+  "mlflow_error": "The saved sklearn model references untrusted types. If you are sure loading these types is safe, set the 'skops_trusted_types' parameter when calling 'log_model' or 'save_model' to the list of trusted types. Root error: Untrusted types found in the file: ['numpy.dtype', 'sklearn.tree._tree.Tree'].\n\n- sklearn.tree._tree.Tree: sklearn.tree._tree.Tree (the shared node storage for DecisionTree*, RandomForest*, ExtraTrees*, and GradientBoosting* models) stores raw node indices (left_child, right_child, feature) that scikit-learn indexes into without bounds checking. A malicious file can set these to out-of-range values: skops loads the object successfully, but calling .predict() on it can then crash the process (segfault) or read out-of-bounds memory. If you created the file yourself or otherwise fully trust its source, you can load it with trusted=[\"sklearn.tree._tree.Tree\"].\n\nOnly add the specific types you have reviewed and trust to the `trusted` argument; avoid passing everything reported by get_untrusted_types() just to make a file load."
+}
